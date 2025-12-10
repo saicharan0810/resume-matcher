@@ -43,7 +43,7 @@ An intelligent resume matching system that uses semantic analysis, NLP, and LLM-
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/saicharan0810/resume-matcher
 cd resume-matcher
 ```
 
